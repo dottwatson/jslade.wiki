@@ -8,6 +8,7 @@ These wiki pages are **synced automatically** from [`docs/`](https://github.com/
 
 - [[Getting-started]] — Quick start, first component
 - [[Components]] — Lifecycle, state, parent/child tree
+- [[Load-resources]] — Lazy JS/CSS (`loadResources`) vs `use()`
 - [[Registering-components]] — Loading from backend, fetch, scanDOM
 - [[Custom-directives]] — Register your own template directives
 - [[Build]] — Building the package (contributors)
