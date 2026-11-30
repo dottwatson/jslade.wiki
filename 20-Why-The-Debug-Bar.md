@@ -52,7 +52,7 @@ Next step: [[Setup and workflow|21 Setup And Workflow]].
 
 ---
 
-## When to use it in this book
+## When to use it in this guide
 
 - **Part II tutorials** — verify one instance, edit state live ([[Components tab|22 Components Tab]])
 - **Part IV wire** — follow messages on **WireBus** ([[WireBus tab|23 Wirebus Tab]])

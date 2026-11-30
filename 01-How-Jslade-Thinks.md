@@ -116,4 +116,4 @@ Next: [[The .jsd file|02 Jsd Anatomy]] — the file shape every component shares
 
 ---
 
-← [[About this book|00 Preface]] · [[The .jsd file|02 Jsd Anatomy]] →
+← [[About this guide|00 Preface]] · [[The .jsd file|02 Jsd Anatomy]] →

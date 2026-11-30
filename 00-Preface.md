@@ -1,18 +1,18 @@
-# About this book
+# About this guide
 
 This guide is for developers who embed **Jslade** in server-rendered pages — PHP, Rails,
 Django, static HTML behind a web server, or any stack that already outputs HTML and wants
 **live, reactive islands** without rebuilding the site as a single-page application.
 
 Jslade is new. Most teams have no shared mental model yet for how it compiles templates,
-patches the DOM, wires parent/child components, or loads assets lazily. This book starts from
+patches the DOM, wires parent/child components, or loads assets lazily. This guide starts from
 **how the engine thinks**, walks through **hands-on tutorials**, then goes deeper into every
 public feature — including the **debug bar**, which is the recommended way to see what your
 components are doing while you learn.
 
 ---
 
-## How the book is organized
+## How this guide is organized
 
 Each part builds on the previous one:
 
@@ -28,8 +28,8 @@ Each part builds on the previous one:
 | **VIII — Troubleshooting** | FAQ and local dev workflow |
 
 Appendices collect quick-reference tables. **Contributors** who work on the engine itself
-should read [[contributing/build.md|Build]] — that material is outside the
-user-facing book.
+should read [[contributing/build.md|Build]] — that material is outside this
+guide.
 
 ---
 
@@ -42,8 +42,8 @@ user-facing book.
 [[Debug bar setup|21 Setup And Workflow]] →
 [[Registering components|15 Registering Components]]
 
-**Full book**  
-Part I through VIII in order.
+**The whole guide**  
+Part I through VIII, in order.
 
 **Debug-first** (you know React/Vue and want visibility first)  
 [[Mental model|01 How Jslade Thinks]] →
@@ -68,9 +68,9 @@ Part I through VIII in order.
 
 ---
 
-## Where this book is published
+## Where this guide lives
 
-- **In the repository:** `package/docs/` (this folder)
+- **In the repository:** `docs/` (this folder)
 - **On GitHub Wiki:** synced automatically on push to `main` — do not edit wiki pages in
   the GitHub UI
 

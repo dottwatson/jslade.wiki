@@ -1,7 +1,7 @@
 ### [[Home]]
 
 **Preface**
-- [[About this book|00 Preface]]
+- [[About this guide|00 Preface]]
 
 **Part I — Mental model**
 - [[How Jslade thinks|01 How Jslade Thinks]]

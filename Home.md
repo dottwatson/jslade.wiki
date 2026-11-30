@@ -9,7 +9,7 @@ These wiki pages are **synced automatically** from [`docs/`](https://github.com/
 ### Quick start (2–3 hours)
 [[01 How Jslade Thinks]] → [[04 Counter]] → [[05 Task List]] → [[20 Why The Debug Bar]] → [[21 Setup And Workflow]] → [[15 Registering Components]]
 
-### Full book
+### The whole guide
 [[00 Preface]] → [[01 How Jslade Thinks]] → [[02 Jsd Anatomy]] → [[03 Boot Sequence]] → [[04 Counter]] → [[05 Task List]] → [[06 Cart Tutorial]] → [[07 Script Block]] → [[08 Template Language]] → [[09 Event Directives]] → [[10 Scoped Css]] → [[11 Javascript Subset]] → [[12 Component Tree]] → [[13 Wire Localwire]] → [[14 Instance Api]] → [[15 Registering Components]] → [[16 Props From Backend]] → [[17 Load Resources]] → [[18 Csp Security Performance]] → [[19 Engine Events]] → [[19 Custom Directives]] → [[20 Why The Debug Bar]] → [[21 Setup And Workflow]] → [[22 Components Tab]] → [[23 Wirebus Tab]] → [[24 Resources And Performance]] → [[25 Templates And Directives]] → [[26 Programmatic Api]] → [[27 Architecture And Customization]] → [[28 Common Errors Faq]] → [[29 Local Development]] → [[A Cheatsheet]] → [[G Debug Bar Quick Reference]] → [[Build]]
 
 ### Debug-first (coming from React/Vue)
@@ -18,7 +18,7 @@ These wiki pages are **synced automatically** from [`docs/`](https://github.com/
 ## Contents
 
 ### Preface
-- [[00 Preface]] — About this book
+- [[00 Preface]] — About this guide
 
 ### Part I — Mental model
 - [[01 How Jslade Thinks]] — How Jslade thinks
