@@ -8,9 +8,33 @@ One-page reference. Narrative guides live in Parts I–VIII.
 
 ```js
 Jslade.import({ 'name': '<noembed …>…</noembed>' })
-Jslade.start()                    // required
+Jslade.hasComponent('name')       // registered or compiled
+Jslade.start()                    // required; returns a Promise
 Jslade.start({ dev: true, root: el })
+const row = await Jslade.renderTo('#slot', 'name', props)
+// start / mountAll / renderTo mount in the same turn when nothing is fetched.
+// await reads the return value and waits for component:resolve.
 ```
+
+---
+
+## Engine events
+
+```js
+Jslade.before('component:resolve', (request) => fetch(url).then(…))  // missing names only
+Jslade.before('component:request', ({ name, state }) => { … })       // sync; every use
+Jslade.after('mount', ({ instance }) => { … })
+Jslade.once('compile', ({ name }) => { … })
+Jslade.off('mount', fn)
+
+// before: return false (===) blocks the action
+// only component:resolve may return a Promise
+```
+
+Events: `component:request`, `component:resolve`, `compile`, `mount`, `unmount`, `resource:load`,
+`directive:register`, `wire:send`, `wire:subscribe`, `wire:unsubscribe`.
+
+Details: [[19 Engine Events|Engine events]].
 
 ---
 
@@ -45,7 +69,7 @@ Jslade.start({ dev: true, root: el })
 |-----|---------|
 | `props({ … })` | Default reactive state |
 | `use({ … })` | Bind outer helpers into template |
-| `mount` / `updated` / `unmount` | Lifecycle (live instances only) |
+| `mount` / `updated` / `unmount` | Lifecycle (live instances only). `unmount` also runs when the mount node or an ancestor leaves the document |
 | `this.prop` | Shorthand for `this.state.prop` |
 
 Methods: **`function name() { }`** only — not `const name = () => {}`.
@@ -85,7 +109,7 @@ attachDebug(Jslade)   // after start()
 // Ctrl+\ toggle — Jslade.debug.instances(), .messages(), …
 ```
 
-Full guide: Part VII — [[20-Why-The-Debug-Bar|Debug bar]].
+Full guide: Part VII — [[20 Why The Debug Bar|Debug bar]].
 
 ---
 
@@ -102,4 +126,4 @@ Full guide: Part VII — [[20-Why-The-Debug-Bar|Debug bar]].
 
 ---
 
-← [[29-Local-Development|Local development]] · [[G-Debug-Bar-Quick-Reference|Debug bar quick reference]] →
+← [[29 Local Development|Local development]] · [[G Debug Bar Quick Reference|Debug bar quick reference]] →

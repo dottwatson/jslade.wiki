@@ -14,8 +14,8 @@ Jslade is designed for pages with strict CSP:
 When using `loadResources`, classic scripts need `script-src` for that origin; `type: 'module'`
 entries need the module URL allowlisted. Pass `attrs: { nonce: '…' }` for nonce-based CSP.
 
-Details: [[11-Javascript-Subset|JavaScript subset]],
-[[17-Load-Resources|loadResources]].
+Details: [[11 Javascript Subset|JavaScript subset]],
+[[17 Load Resources|loadResources]].
 
 ---
 
@@ -42,7 +42,7 @@ then patches the DOM. There is no fine-grained dependency tracking.
 | Many instances on one page | Each instance is independent — acceptable for typical island counts |
 
 Use the debug bar **Performance** tab to watch render counts and cumulative timing
-([[24-Resources-And-Performance|Resources and Performance]]).
+([[24 Resources And Performance|Resources and Performance]]).
 
 ---
 
@@ -52,10 +52,10 @@ Use the debug bar **Performance** tab to watch render counts and cumulative timi
 - Very large reactive trees with constant micro-updates → frameworks with granular reactivity
 - Team already standardized on a SPA stack → adding a second template language rarely pays off
 
-For deep integration patterns see [[15-Registering-Components|Registering components]] and
-[[14-Instance-Api|Instance API]].
+For deep integration patterns see [[15 Registering Components|Registering components]] and
+[[14 Instance Api|Instance API]].
 
 
 ---
 
-← [[17-Load-Resources|Lazy JS/CSS (loadResources)]] · [[19-Custom-Directives|Custom directives]] →
+← [[17 Load Resources|Lazy JS/CSS (loadResources)]] · [[19 Engine Events|Engine events]] →

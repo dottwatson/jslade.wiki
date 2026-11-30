@@ -79,13 +79,13 @@ Each page path has independent state.
 
 | Tab | Chapter |
 |-----|---------|
-| Components | [[22-Components-Tab|Components tab]] |
-| WireBus | [[23-Wirebus-Tab|WireBus tab]] |
-| Resources, Performance | [[24-Resources-And-Performance|Resources and Performance]] |
-| Templates, Directives | [[25-Templates-And-Directives|Templates and Directives]] |
-| API | [[26-Programmatic-Api|Programmatic API]] |
+| Components | [[22 Components Tab|Components tab]] |
+| WireBus | [[23 Wirebus Tab|WireBus tab]] |
+| Resources, Performance | [[24 Resources And Performance|Resources and Performance]] |
+| Templates, Directives | [[25 Templates And Directives|Templates and Directives]] |
+| API | [[26 Programmatic Api|Programmatic API]] |
 
 
 ---
 
-← [[20-Why-The-Debug-Bar|Why the debug bar]] · [[22-Components-Tab|Components tab]] →
+← [[20 Why The Debug Bar|Why the debug bar]] · [[22 Components Tab|Components tab]] →

@@ -16,7 +16,7 @@ Shows the **50 most recent** loads (type, URL, status, time).
 
 Assets are **not** removed on unmount — the log tracks load activity, not current ownership.
 
-Guide: [[17-Load-Resources|Lazy JS/CSS (loadResources)]].
+Guide: [[17 Load Resources|Lazy JS/CSS (loadResources)]].
 
 ---
 
@@ -35,9 +35,9 @@ Use this tab to internalize Jslade's model: **each state change re-runs the full
 for that instance. High render counts on a single instance may mean splitting into child
 components or avoiding unconditional writes in `updated()`.
 
-See [[18-Csp-Security-Performance|CSP, security, performance]].
+See [[18 Csp Security Performance|CSP, security, performance]].
 
 
 ---
 
-← [[23-Wirebus-Tab|WireBus tab]] · [[25-Templates-And-Directives|Templates and Directives tabs]] →
+← [[23 Wirebus Tab|WireBus tab]] · [[25 Templates And Directives|Templates and Directives tabs]] →

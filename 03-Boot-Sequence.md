@@ -30,6 +30,15 @@ Call **`start()` again** after you inject new `<jslade>` placeholders via AJAX. 
 idempotent for definitions already registered; it mounts any placeholder that does not yet
 have a live instance attached.
 
+Removing a mounted node from the document — the placeholder itself, or an ancestor —
+runs **`unmount()`** on that instance and on every instance inside it. Wires, the live
+registry and child instances are released. A node the morph only moves stays mounted,
+because it is back in the document before the check runs. Putting the same element back
+later does not remount it: **`.component`** still points at the dead instance, so call
+**`start()`** / **`mountAll()`** on new placeholder elements. Clearing **`innerHTML`** on
+the element you passed to **`renderTo()`** does not retire that root, because the mount
+node never leaves the document. Remove that element, or call **`unmount()`**.
+
 ---
 
 
@@ -168,14 +177,20 @@ path described in this guide.
 | Typical use | Preview snippets, static fragments | Buttons, forms, filters, widgets |
 
 ```js
-// One-shot: no instance, no reactivity
+// One-shot: no instance, no reactivity. Synchronous. Does not fetch missing names.
 const html = Jslade.render('cart/item', { item: { name: 'Mouse', price: 29 }, quantity: 1 })
 document.getElementById('preview').innerHTML = html
 
-// Live: returns an instance you can update
-const row = Jslade.renderTo('#slot', 'cart/item', { item: { name: 'Mouse', price: 29 }, quantity: 1 })
+// Live: the promise resolves to the instance
+const row = await Jslade.renderTo('#slot', 'cart/item', { item: { name: 'Mouse', price: 29 }, quantity: 1 })
 row.state.quantity = 3   // DOM updates
 ```
+
+`start()`, `mountAll()`, and `renderTo()` return a Promise. When every name is
+already registered, the DOM is written before the call returns, in the same turn.
+`await` reads the instances, and it waits when a `component:resolve` listener
+fetches a missing name (including literal `@component('name')` children).
+Details: [[19 Engine Events|Engine events]].
 
 Use **`render()`** only when you need a string of HTML and never plan to update it through
 Jslade. Use **`<jslade>`** or **`renderTo()`** for every interactive widget on the page.
@@ -186,4 +201,4 @@ Jslade. Use **`<jslade>`** or **`renderTo()`** for every interactive widget on t
 
 ---
 
-← [[02-Jsd-Anatomy|The .jsd file]] · [[04-Counter|Tutorial: counter]] →
+← [[02 Jsd Anatomy|The .jsd file]] · [[04 Counter|Tutorial: counter]] →

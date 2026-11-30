@@ -36,22 +36,22 @@ an alert).
 | **Apply** on State | Live re-render with new state |
 | **✕** destroy | `unmount()`, remove from DOM and tree |
 
-The tree updates in real time as instances are created or destroyed.
+The tree updates in real time as instances are created or destroyed, including when the mount node or an ancestor is removed from the document.
 
 ---
 
 ## 💡 Debug moments
 
-**After [[04-Counter|Counter tutorial]]:** one node `demo/counter` — set
+**After [[04 Counter|Counter tutorial]]:** one node `demo/counter` — set
 `count` to `99` in State → Apply.
 
-**After [[12-Component-Tree|Component tree]]:** expand parent → child
+**After [[12 Component Tree|Component tree]]:** expand parent → child
 nodes; click child label to locate chips on the page.
 
 **When props look wrong:** compare **State** with what you passed in `props='…'` on
-`<jslade>` ([[16-Props-From-Backend|Props from backend]]).
+`<jslade>` ([[16 Props From Backend|Props from backend]]).
 
 
 ---
 
-← [[21-Setup-And-Workflow|Setup and workflow]] · [[23-Wirebus-Tab|WireBus tab]] →
+← [[21 Setup And Workflow|Setup and workflow]] · [[23 Wirebus Tab|WireBus tab]] →

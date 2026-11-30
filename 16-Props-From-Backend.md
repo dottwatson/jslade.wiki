@@ -59,7 +59,7 @@ $props = json_encode(
 <jslade name="cart/item" props='<?= $props ?>'></jslade>
 ```
 
-The import map pattern is covered in [[15-Registering-Components|Registering components]].
+The import map pattern is covered in [[15 Registering Components|Registering components]].
 
 ---
 
@@ -75,7 +75,7 @@ el.component.state.quantity = 5   // reactive update
 Or keep the `renderTo()` return value:
 
 ```js
-const row = Jslade.renderTo('#slot', 'cart/item', { item, quantity: 1 })
+const row = await Jslade.renderTo('#slot', 'cart/item', { item, quantity: 1 })
 row.state.quantity = 3
 ```
 
@@ -92,7 +92,7 @@ Jslade.start({ root: slot })
 slot.querySelector('jslade').component.state.rows = payload.rows
 ```
 
-See [[15-Registering-Components|Registering components — AJAX patterns]].
+See [[15 Registering Components|Registering components — AJAX patterns]].
 
 ---
 
@@ -103,12 +103,12 @@ See [[15-Registering-Components|Registering components — AJAX patterns]].
 | Props seem ignored | Check attribute name is `props`; validate JSON quoting in HTML |
 | Keys do not match script | Names in JSON must match `props({ … })` keys |
 | Huge props blob | Pass ids and fetch detail in `mount()` instead of serializing entire graphs |
-| Stale data after navigation | New placeholder needs new mount or explicit `state` writes |
+| Stale data after navigation | New placeholder needs new mount or explicit `state` writes. The previous instance unmounts when its element leaves the document |
 
 During development, inspect live values in the debug bar **Components → State** panel
-([[22-Components-Tab|Components tab]]).
+([[22 Components Tab|Components tab]]).
 
 
 ---
 
-← [[15-Registering-Components|Registering components]] · [[17-Load-Resources|Lazy JS/CSS (loadResources)]] →
+← [[15 Registering Components|Registering components]] · [[17 Load Resources|Lazy JS/CSS (loadResources)]] →

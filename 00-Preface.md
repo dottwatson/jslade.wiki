@@ -36,23 +36,23 @@ user-facing book.
 ## Reading paths
 
 **Quick start (2–3 hours)**  
-[[01-How-Jslade-Thinks|How Jslade thinks]] →
-[[04-Counter|Counter]] →
-[[05-Task-List|Task list]] →
-[[21-Setup-And-Workflow|Debug bar setup]] →
-[[15-Registering-Components|Registering components]]
+[[01 How Jslade Thinks|How Jslade thinks]] →
+[[04 Counter|Counter]] →
+[[05 Task List|Task list]] →
+[[21 Setup And Workflow|Debug bar setup]] →
+[[15 Registering Components|Registering components]]
 
 **Full book**  
 Part I through VIII in order.
 
 **Debug-first** (you know React/Vue and want visibility first)  
-[[01-How-Jslade-Thinks|Mental model]] →
-[[20-Why-The-Debug-Bar|Why the debug bar]] →
-[[21-Setup-And-Workflow|Setup]] →
-[[22-Components-Tab|Components tab]] →
-[[04-Counter|Counter tutorial]] →
-[[13-Wire-Localwire|Wire]] →
-[[23-Wirebus-Tab|WireBus tab]]
+[[01 How Jslade Thinks|Mental model]] →
+[[20 Why The Debug Bar|Why the debug bar]] →
+[[21 Setup And Workflow|Setup]] →
+[[22 Components Tab|Components tab]] →
+[[04 Counter|Counter tutorial]] →
+[[13 Wire Localwire|Wire]] →
+[[23 Wirebus Tab|WireBus tab]]
 
 ---
 
@@ -63,7 +63,8 @@ Part I through VIII in order.
 - Placeholders use a closing **`</jslade>`** tag, never self-closing form.
 - Event handlers call **`this.methodName()`** — loop variables from `@foreach` are not in
   scope at click time; use `data-*` attributes instead.
-- **`Jslade.start()`** is always required — nothing mounts until you call it.
+- **`Jslade.start()`** is always required — nothing mounts until you call it. It returns
+  a Promise. A page whose components are already registered is mounted in the same turn.
 
 ---
 
@@ -79,4 +80,4 @@ that is the fastest way to connect the prose to what actually happens in the bro
 
 ---
 
-[[01-How-Jslade-Thinks|How Jslade thinks]] →
+[[01 How Jslade Thinks|How Jslade thinks]] →

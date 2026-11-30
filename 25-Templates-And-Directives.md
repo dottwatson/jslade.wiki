@@ -16,7 +16,7 @@ Lists compiled templates (`Jslade.compiledComponents` / `Jslade.list()`). Each e
 
 Read-only. Missing sections show `(empty)`.
 
-Templates from `compile()` or `import()` show full source when available; otherwise metadata
+Templates registered with `import()` show full source when available; otherwise metadata
 only.
 
 Use this tab to verify **lazy compile** ran and markup matches what you expect after editing
@@ -38,7 +38,7 @@ All registered directives with color-coded badges:
 Built-ins populate automatically. Custom directives appear as registered — **before**
 `Jslade.start()`.
 
-Guide: [[19-Custom-Directives|Custom directives]].
+Guide: [[19 Custom Directives|Custom directives]].
 
 If a custom directive is missing here, it was registered too late or the name is misspelled
 in the template.
@@ -46,4 +46,4 @@ in the template.
 
 ---
 
-← [[24-Resources-And-Performance|Resources and Performance tabs]] · [[26-Programmatic-Api|Programmatic API]] →
+← [[24 Resources And Performance|Resources and Performance tabs]] · [[26 Programmatic Api|Programmatic API]] →

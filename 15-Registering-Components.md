@@ -13,7 +13,7 @@ component name  →  raw <noembed>…</noembed> source text
 
 **`Jslade.import()` is not a script loader.** It only registers component sources. To
 lazy-load JS/CSS from a component, use **`this.loadResources()`** —
-[[17-Load-Resources|17-load-resources.md]].
+[[17 Load Resources|17-load-resources.md]].
 
 The raw text includes the full outer `<noembed name="…">…</noembed>` block.
 Your backend, build step, or inline HTML provides the map; Jslade parses and compiles when
@@ -24,8 +24,13 @@ for organising sources and for editor syntax highlighting. Your backend or build
 scan any file format you choose.
 
 Nothing mounts until you call **`Jslade.start()`** (or the alias **`Jslade.bootstrap()`**).
-Use **`Jslade.renderTo()`** only after the template is registered — via **`import()`**,
-in-page **`<noembed>`**, or **`compile()`**. There is no autostart.
+**`start()`**, **`mountAll()`**, and **`renderTo()`** return a Promise. **`await`** reads
+the instances. A name that is already registered — via **`import()`** or an in-page
+**`<noembed>`** — is mounted in the same turn, before the call returns. A missing name
+can be fetched from **`before('component:resolve')`**, which also covers literal
+**`@component('name')`** children. See [[19 Engine Events|Engine events]].
+**`render()`** does not wait. There is no autostart. Compilation is internal and runs on
+first use. A name already registered is never replaced.
 
 ---
 
@@ -336,13 +341,14 @@ calling **`start()`** again.
 
 When you control the container in JavaScript and do not need a declarative `<jslade>`
 placeholder, **`Jslade.renderTo()`** renders and mounts a template that is already
-registered (or still held as lazy source from **`import()`** / **`scanDOM()`**).
-It does not register new component source by itself.
+registered (or still held as lazy source from **`import()`** / **`scanDOM()`**), or one
+that **`component:resolve`** has just supplied. It does not register new component
+source by itself. The call returns a Promise of the instance.
 
 ```js
 Jslade.import({ 'cart/item': rawText })
 
-const row = Jslade.renderTo(
+const row = await Jslade.renderTo(
     '#cart-lines',
     'cart/item',
     { item: { name: 'Keyboard', price: 49 }, quantity: 2 }
@@ -352,6 +358,10 @@ row.state.quantity = 5
 row.find('.qty').textContent
 row.unmount()
 ```
+
+Removing the container element from the document runs the same **`unmount()`**. Replacing
+that container's **`innerHTML`** does not: the mount node is still connected, so the root
+stays in **`Jslade.instances()`**.
 
 | Argument | Type | Purpose |
 |---|---|---|
@@ -371,7 +381,7 @@ const instance = el.component
 ### Detached instances
 
 ```js
-const widget = Jslade.renderTo(null, 'cart/item', { item, quantity: 1 })
+const widget = await Jslade.renderTo(null, 'cart/item', { item, quantity: 1 })
 // … later, when the target exists:
 widget.renderTo('#sidebar')
 ```
@@ -383,24 +393,31 @@ state updates before it is attached to the document.
 
 ---
 
-## Method 5 — `Jslade.compile()` at runtime
+## Compilation
 
-When you generate a component entirely in JavaScript without a file on disk:
+Compilation is not a public call. The first **`render()`**, **`renderTo()`**, or `<jslade>`
+mount compiles the source already stored by **`import()`** or **`scanDOM()`**. If that name
+is already compiled, the stored definition stays. Nothing in the public API swaps one
+component body for another.
+
+A component that exists only in JavaScript is still registered with **`import()`**, passing
+the parts instead of a `<noembed>` string:
 
 ```js
-Jslade.compile('dynamic/banner', {
-    script: 'props({ text: "" })',
-    markup: '<p>{{ text }}</p>',
-    scopedStyles: '',
-    scopeTargets: false,
+Jslade.import({
+    'dynamic/banner': {
+        script: 'props({ text: "" })',
+        markup: '<p>{{ text }}</p>',
+        scopedStyles: '',
+        scopeTargets: false,
+    },
 })
 
-const banner = Jslade.renderTo('#slot', 'dynamic/banner', { text: 'Sale today' })
+const banner = await Jslade.renderTo('#slot', 'dynamic/banner', { text: 'Sale today' })
 ```
 
-**`compile()`** compiles immediately and **replaces** any existing compiled definition
-with the same name. Only **`import()`** is idempotent (first registration wins). Prefer
-`*.jsd` files (or your team’s convention) for anything maintained by hand.
+A second **`import()`** of `dynamic/banner` does nothing. Prefer `*.jsd` files (or your
+team’s convention) for anything maintained by hand.
 
 ---
 
@@ -449,11 +466,24 @@ Jslade.start({ root: container })
 Definitions already registered through **`import()`** do not need to be imported again.
 Only the new placeholders mount.
 
+The `<jslade>` elements that `innerHTML` just removed leave the document, so their
+instances **`unmount()`** on their own, including `@component` children. You do not call
+**`remove()`** first. New tags are new elements: they still need **`start({ root })`** or
+**`mountAll()`**. Reinserting a removed placeholder does not bring the old instance back.
+
+If the node you overwrite is itself the **`renderTo()`** container, that root stays
+alive, because the mount element is still in the page. Child instances inside it are
+released. Retire that root with **`instance.unmount()`** or by removing the element.
+
 Alternatively:
 
 ```js
-Jslade.mountAll(container)
+await Jslade.mountAll(container)
 ```
+
+If those names are not imported yet, the same `await` waits while
+`component:resolve` fetches them. A name → URL map for that hook is in
+[[19 Engine Events#name-to-url-catalog|Engine events]].
 
 ### Templates and data in one API response
 
@@ -474,7 +504,7 @@ const payload = await fetch('/api/panel').then(function (r) { return r.json() })
 
 Jslade.import(payload.templates)
 
-const panel = Jslade.renderTo('#slot', 'reports/table', { rows: payload.rows })
+const panel = await Jslade.renderTo('#slot', 'reports/table', { rows: payload.rows })
 
 // later, update without re-importing templates:
 panel.state.rows = newRows
@@ -510,7 +540,7 @@ server map must win.
 | Production site with sources on disk | Server embeds JSON map → `import()` → `start()` |
 | Prototype or docs page | In-page `<noembed>` → `start()` only |
 | Admin panel loading a widget via fetch | `import()` new templates once → `renderTo()` |
-| Single widget controlled entirely in JS | `import()` or `compile()` → `renderTo()` |
+| Single widget controlled entirely in JS | `import()` with a source string or an object → `renderTo()` |
 | List of rows rendered server-side as HTML strings | `render()` per row (no registration of mount) OR one parent `<jslade>` with data props |
 
 ---
@@ -518,13 +548,17 @@ server map must win.
 ## Introspection and troubleshooting
 
 ```js
+Jslade.hasComponent('cart/item') // registered or compiled
 Jslade.list()                    // compiled component names only
 Jslade.instances()               // snapshot of live instances by template name
 document.querySelector('jslade[name="cart/item"]').component
 ```
 
-Names still held as lazy source in memory (registered via **`import()`** but not yet
-compiled) do **not** appear in **`list()`** until first use.
+**`hasComponent(name)`** is `true` when the definition is in memory — via **`import()`**,
+**`scanDOM()`**, or already compiled. It is `false` for unknown names.
+
+Names still held as lazy source (registered but not yet compiled) appear in
+**`hasComponent()`** but **not** in **`list()`** until first use.
 
 | Symptom | Likely cause |
 |---|---|
@@ -554,4 +588,4 @@ component and approximate source location when compile fails.
 
 ---
 
-← [[14-Instance-Api|Instance API]] · [[16-Props-From-Backend|Props from the backend]] →
+← [[14 Instance Api|Instance API]] · [[16 Props From Backend|Props from the backend]] →

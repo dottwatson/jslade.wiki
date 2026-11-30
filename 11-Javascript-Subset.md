@@ -58,4 +58,4 @@ results on **`state`** for the template to read.
 
 ---
 
-← [[10-Scoped-Css|Scoped CSS]] · [[12-Component-Tree|Component tree]] →
+← [[10 Scoped Css|Scoped CSS]] · [[12 Component Tree|Component tree]] →

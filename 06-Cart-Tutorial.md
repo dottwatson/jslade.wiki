@@ -137,4 +137,4 @@ full.
 
 ---
 
-← [[05-Task-List|Tutorial: task list]] · [[07-Script-Block|Script block]] →
+← [[05 Task List|Tutorial: task list]] · [[07 Script Block|Script block]] →

@@ -38,13 +38,20 @@ markup + script  →  compile (lazy)  →  render function  →  DOM patch
 
 1. **Definition** — a `<noembed name="cart/item">` block with optional `<script>`,
    `<style scoped>`, and `<template>`.
-2. **Registration** — `Jslade.import({ 'cart/item': rawSource })`, in-page `<noembed>` picked
-   up by `scanDOM()`, or `Jslade.compile()` at runtime. Registration stores source; it does
-   **not** compile yet.
+2. **Registration** — `Jslade.import({ 'cart/item': rawSource })`, or an in-page `<noembed>`
+   picked up by `scanDOM()`. Registration stores source; it does **not** compile yet.
+   The first use compiles that stored source. A name already registered is never replaced.
 3. **Mount** — `Jslade.start()` finds `<jslade name="cart/item">` placeholders (or you call
-   `Jslade.renderTo()`). First use triggers **compile**, then **render** into the placeholder.
+   `Jslade.renderTo()`). If that name is missing, `component:resolve` runs first, then
+   the same call for each literal `@component('name')` child, and only then the engine
+   paints. A name already in memory skips that step and mounts in the same turn.
+   First use triggers **compile**, then **render** into the placeholder.
+   `start()`, `mountAll()`, and `renderTo()` return a Promise.
 4. **Update** — user interaction or external code writes to `instance.state` → template
    re-runs → DOM morph → `updated()` hook (not `mount()` again).
+5. **Teardown** — `unmount()` / `remove()`, a child discarded by morph, or the mount node
+   (or an ancestor) leaving the document. The same teardown runs in every case: children,
+   the `unmount()` hook, Wire subscriptions, then the live registry.
 
 ```
 load jslade.min.js
@@ -67,7 +74,7 @@ load jslade.min.js
 If users can interact with it, use **live instances**. Use `render()` only when you need a
 string and will never update it through Jslade.
 
-Details: [[14-Instance-Api|Instance API]].
+Details: [[14 Instance Api|Instance API]].
 
 ---
 
@@ -100,13 +107,13 @@ download anything.
 
 ## How to explore while reading
 
-Install the **debug bar** in development ([[21-Setup-And-Workflow|setup]]).
+Install the **debug bar** in development ([[21 Setup And Workflow|setup]]).
 It shows the instance tree, Wire traffic, render timings, and compiled templates — the same
 pipeline described above, visible in the browser.
 
-Next: [[02-Jsd-Anatomy|The .jsd file]] — the file shape every component shares.
+Next: [[02 Jsd Anatomy|The .jsd file]] — the file shape every component shares.
 
 
 ---
 
-← [[00-Preface|About this book]] · [[02-Jsd-Anatomy|The .jsd file]] →
+← [[00 Preface|About this book]] · [[02 Jsd Anatomy|The .jsd file]] →

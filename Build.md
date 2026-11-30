@@ -270,7 +270,7 @@ See **`tests/README.md`** for layout and how to add cases.
 
 | Path | Entry | Used by |
 |------|--------|---------|
-| **AST (default)** | `compileMarkupToAst()` | `Jslade.compile()`, all live components |
+| **AST (default)** | `compileMarkupToAst()` | First use of a registered component |
 | **String emitter (legacy export)** | `compileMarkupSource()` | Advanced tooling; emits a JS function body via `handlerFn` + `createDirectiveContext` |
 
 Both paths share the same directive registry. **`compileMarkupSource()`** is exported for low-level experiments — production templates always use the AST pipeline. Tests: `tests/unit/markup-legacy.test.js`.
@@ -314,22 +314,22 @@ and README. Generated artifacts you do not list there are never published.
 User documentation lives in **`docs/`** as a structured book. Chapter order, parts, and
 reading paths are defined in **`docs/_book.json`**.
 
-When you push changes under `docs/` to **`main`**, the workflow
+When you push changes under `docs/` to **`main`**, the repo-root workflow
 **`.github/workflows/sync-wiki.yml`** runs **`scripts/sync-wiki.mjs`**, which:
 
 - Flattens chapter files into wiki pages (`01-How-Jslade-Thinks.md`, …)
-- Rewrites relative markdown links to `[[Wiki-Links]]`
+- Rewrites relative markdown links to `[[Page Title|label]]` (GitHub resolves titles with spaces, not filename hyphens)
 - Generates **`Home.md`** and **`_Sidebar.md`**
 
 Do not edit wiki pages in the GitHub UI — changes are overwritten on the next sync.
 
 To run a sync manually: **Actions → Sync wiki from docs → Run workflow**.
 
-To preview locally:
+To preview locally (Markdown links that work in the editor):
 
 ```sh
-node scripts/sync-wiki.mjs ../wiki-preview
-# inspect wiki-preview/Home.md and _Sidebar.md
+npm run wiki:preview
+# open wiki-preview/Home.md
 ```
 
 ---
@@ -388,4 +388,4 @@ Edit src/jslade/**/*.js
 
 ---
 
-← [[G-Debug-Bar-Quick-Reference|Debug bar quick reference]]
+← [[G Debug Bar Quick Reference|Debug bar quick reference]]

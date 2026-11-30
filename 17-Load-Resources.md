@@ -11,7 +11,7 @@ this.loadResources(entries)     // from a live instance — delegates to Jslade
 Both return a **Promise**. Call them from **`mount()`**. This is **not** `Jslade.import()` —
 that API registers component **source** strings (`<noembed>…</noembed>`), not network assets.
 
-Full API notes also live in [[07-Script-Block|07-script-block.md]].
+Full API notes also live in [[07 Script Block|07-script-block.md]].
 Live demo: `playgrounds/sandbox/` → `demo/lazy-widget`.
 
 ---
@@ -133,7 +133,7 @@ this.loadResources({
 6. `global` is checked on **every** success path (`test`, DOM hit, network).
 7. Failure or timeout **drops that cache key** so a later call can retry. A tag **this**
    call inserted is removed on `error`. Tags that were already on the page stay.
-8. **`unmount()` does not remove** scripts or styles.
+8. **`unmount()` does not remove** scripts or styles. That includes the `unmount()` that runs when the mount node leaves the document.
 
 With `Jslade.start({ dev: true })`, the console logs cache hits versus network inserts.
 
@@ -244,4 +244,4 @@ early in `.then()` / `.catch()` when `_unmounted` is set — the CDN can finish 
 
 ---
 
-← [[16-Props-From-Backend|Props from the backend]] · [[18-Csp-Security-Performance|CSP, security, performance]] →
+← [[16 Props From Backend|Props from the backend]] · [[18 Csp Security Performance|CSP, security, performance]] →
