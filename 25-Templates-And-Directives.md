@@ -38,7 +38,7 @@ All registered directives with color-coded badges:
 Built-ins populate automatically. Custom directives appear as registered — **before**
 `Jslade.start()`.
 
-Guide: [[19 Custom Directives|Custom directives]].
+Guide: [[Custom directives|19 Custom Directives]].
 
 If a custom directive is missing here, it was registered too late or the name is misspelled
 in the template.
@@ -46,4 +46,4 @@ in the template.
 
 ---
 
-← [[24 Resources And Performance|Resources and Performance tabs]] · [[26 Programmatic Api|Programmatic API]] →
+← [[Resources and Performance tabs|24 Resources And Performance]] · [[Programmatic API|26 Programmatic Api]] →

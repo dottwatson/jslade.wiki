@@ -478,4 +478,4 @@ behaviour across the entire application.
 
 ---
 
-← [[19 Engine Events|Engine events]] · [[20 Why The Debug Bar|Why the debug bar]] →
+← [[Engine events|19 Engine Events]] · [[Why the debug bar|20 Why The Debug Bar]] →

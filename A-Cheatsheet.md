@@ -34,7 +34,7 @@ Jslade.off('mount', fn)
 Events: `component:request`, `component:resolve`, `compile`, `mount`, `unmount`, `resource:load`,
 `directive:register`, `wire:send`, `wire:subscribe`, `wire:unsubscribe`.
 
-Details: [[19 Engine Events|Engine events]].
+Details: [[Engine events|19 Engine Events]].
 
 ---
 
@@ -109,7 +109,7 @@ attachDebug(Jslade)   // after start()
 // Ctrl+\ toggle — Jslade.debug.instances(), .messages(), …
 ```
 
-Full guide: Part VII — [[20 Why The Debug Bar|Debug bar]].
+Full guide: Part VII — [[Debug bar|20 Why The Debug Bar]].
 
 ---
 
@@ -126,4 +126,4 @@ Full guide: Part VII — [[20 Why The Debug Bar|Debug bar]].
 
 ---
 
-← [[29 Local Development|Local development]] · [[G Debug Bar Quick Reference|Debug bar quick reference]] →
+← [[Local development|29 Local Development]] · [[Debug bar quick reference|G Debug Bar Quick Reference]] →

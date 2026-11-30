@@ -196,7 +196,7 @@ placeholders.
 The debug bar still listens on `Jslade._hooks` (legacy internal arrays). Public
 `after('wire:send')` and `after('resource:load')` mirror the same payloads.
 
-See [[27 Architecture And Customization|Architecture and customization]].
+See [[Architecture and customization|27 Architecture And Customization]].
 
 ---
 
@@ -213,11 +213,11 @@ Event payloads use **`state`**: `missing` | `registered` | `compiled` — same d
 
 ## Related
 
-- [[15 Registering Components|Registering components]]
-- [[17 Load Resources|Lazy JS/CSS (loadResources)]]
-- [[14 Instance Api|Instance API]] — per-component `mount()` / `unmount()` hooks
+- [[Registering components|15 Registering Components]]
+- [[Lazy JS/CSS (loadResources)|17 Load Resources]]
+- [[Instance API|14 Instance Api]] — per-component `mount()` / `unmount()` hooks
 
 
 ---
 
-← [[18 Csp Security Performance|CSP, security, performance]] · [[19 Custom Directives|Custom directives]] →
+← [[CSP, security, performance|18 Csp Security Performance]] · [[Custom directives|19 Custom Directives]] →

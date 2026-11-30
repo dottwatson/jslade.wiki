@@ -59,7 +59,7 @@ $props = json_encode(
 <jslade name="cart/item" props='<?= $props ?>'></jslade>
 ```
 
-The import map pattern is covered in [[15 Registering Components|Registering components]].
+The import map pattern is covered in [[Registering components|15 Registering Components]].
 
 ---
 
@@ -92,7 +92,7 @@ Jslade.start({ root: slot })
 slot.querySelector('jslade').component.state.rows = payload.rows
 ```
 
-See [[15 Registering Components|Registering components — AJAX patterns]].
+See [[Registering components — AJAX patterns|15 Registering Components]].
 
 ---
 
@@ -106,9 +106,9 @@ See [[15 Registering Components|Registering components — AJAX patterns]].
 | Stale data after navigation | New placeholder needs new mount or explicit `state` writes. The previous instance unmounts when its element leaves the document |
 
 During development, inspect live values in the debug bar **Components → State** panel
-([[22 Components Tab|Components tab]]).
+([[Components tab|22 Components Tab]]).
 
 
 ---
 
-← [[15 Registering Components|Registering components]] · [[17 Load Resources|Lazy JS/CSS (loadResources)]] →
+← [[Registering components|15 Registering Components]] · [[Lazy JS/CSS (loadResources)|17 Load Resources]] →

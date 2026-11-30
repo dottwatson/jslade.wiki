@@ -74,7 +74,7 @@ load jslade.min.js
 If users can interact with it, use **live instances**. Use `render()` only when you need a
 string and will never update it through Jslade.
 
-Details: [[14 Instance Api|Instance API]].
+Details: [[Instance API|14 Instance Api]].
 
 ---
 
@@ -107,13 +107,13 @@ download anything.
 
 ## How to explore while reading
 
-Install the **debug bar** in development ([[21 Setup And Workflow|setup]]).
+Install the **debug bar** in development ([[setup|21 Setup And Workflow]]).
 It shows the instance tree, Wire traffic, render timings, and compiled templates — the same
 pipeline described above, visible in the browser.
 
-Next: [[02 Jsd Anatomy|The .jsd file]] — the file shape every component shares.
+Next: [[The .jsd file|02 Jsd Anatomy]] — the file shape every component shares.
 
 
 ---
 
-← [[00 Preface|About this book]] · [[02 Jsd Anatomy|The .jsd file]] →
+← [[About this book|00 Preface]] · [[The .jsd file|02 Jsd Anatomy]] →

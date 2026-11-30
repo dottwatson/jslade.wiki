@@ -119,7 +119,7 @@ function remove(e) {
 
 Do **not** write `@click(this.remove(item.id))` — `item` is out of scope when the click fires.
 
-Full reference: [[09 Event Directives|Event directives]].
+Full reference: [[Event directives|09 Event Directives]].
 
 ---
 
@@ -129,9 +129,9 @@ Full reference: [[09 Event Directives|Event directives]].
 2. Edit **State** → set `"items": []` → **Apply** — the `@if` empty branch should render.
 3. Tab **Performance** — click Add a few times and watch **Total renders** increment.
 
-Next: [[06 Cart Tutorial|Cart line item]] — props from the server and a production-shaped page.
+Next: [[Cart line item|06 Cart Tutorial]] — props from the server and a production-shaped page.
 
 
 ---
 
-← [[04 Counter|Tutorial: counter]] · [[06 Cart Tutorial|Tutorial: cart line item]] →
+← [[Tutorial: counter|04 Counter]] · [[Tutorial: cart line item|06 Cart Tutorial]] →

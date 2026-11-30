@@ -20,7 +20,7 @@ ship it to production.
 | Re-read `.jsd` source to see compile output | **Templates** tab — compiled script + markup |
 
 The bar hooks into **native engine events** (`Jslade._hooks`) — no monkey-patching. Details:
-[[27 Architecture And Customization|Architecture and customization]].
+[[Architecture and customization|27 Architecture And Customization]].
 
 ---
 
@@ -48,18 +48,18 @@ Minimal setup:
 </script>
 ```
 
-Next step: [[21 Setup And Workflow|Setup and workflow]].
+Next step: [[Setup and workflow|21 Setup And Workflow]].
 
 ---
 
 ## When to use it in this book
 
-- **Part II tutorials** — verify one instance, edit state live ([[22 Components Tab|Components tab]])
-- **Part IV wire** — follow messages on **WireBus** ([[23 Wirebus Tab|WireBus tab]])
-- **Part V loadResources** — confirm cache vs network ([[24 Resources And Performance|Resources tab]])
-- **Part VI custom directives** — confirm registration ([[25 Templates And Directives|Directives tab]])
+- **Part II tutorials** — verify one instance, edit state live ([[Components tab|22 Components Tab]])
+- **Part IV wire** — follow messages on **WireBus** ([[WireBus tab|23 Wirebus Tab]])
+- **Part V loadResources** — confirm cache vs network ([[Resources tab|24 Resources And Performance]])
+- **Part VI custom directives** — confirm registration ([[Directives tab|25 Templates And Directives]])
 
-Quick reference: [[G Debug Bar Quick Reference|Appendix G]].
+Quick reference: [[Appendix G|G Debug Bar Quick Reference]].
 
 ---
 
@@ -79,4 +79,4 @@ full DOM hierarchy.
 
 ---
 
-← [[19 Custom Directives|Custom directives]] · [[21 Setup And Workflow|Setup and workflow]] →
+← [[Custom directives|19 Custom Directives]] · [[Setup and workflow|21 Setup And Workflow]] →

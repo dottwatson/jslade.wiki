@@ -2,7 +2,7 @@
 
 The smallest useful live component: one number, two buttons, reactive updates.
 
-This tutorial assumes you completed [[03 Boot Sequence|Boot sequence]] or
+This tutorial assumes you completed [[Boot sequence|03 Boot Sequence]] or
 already load the engine and call `Jslade.start()`.
 
 ---
@@ -85,13 +85,13 @@ updates in place.
 
 ## 💡 Debug moment
 
-1. Add the [[21 Setup And Workflow|debug bar]] and call `attachDebug(Jslade)` after `start()`.
+1. Add the [[debug bar|21 Setup And Workflow]] and call `attachDebug(Jslade)` after `start()`.
 2. Press `Ctrl + \` → tab **Components**.
 3. You should see one instance (`demo/counter`). Click ℹ → edit **State** JSON to `{ "count": 42 }` → **Apply** — the DOM updates without reload.
 
-Next: [[05 Task List|Task list]] — conditionals, loops, and form input.
+Next: [[Task list|05 Task List]] — conditionals, loops, and form input.
 
 
 ---
 
-← [[03 Boot Sequence|Boot sequence]] · [[05 Task List|Tutorial: task list]] →
+← [[Boot sequence|03 Boot Sequence]] · [[Tutorial: task list|05 Task List]] →

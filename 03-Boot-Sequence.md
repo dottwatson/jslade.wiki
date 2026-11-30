@@ -190,7 +190,7 @@ row.state.quantity = 3   // DOM updates
 already registered, the DOM is written before the call returns, in the same turn.
 `await` reads the instances, and it waits when a `component:resolve` listener
 fetches a missing name (including literal `@component('name')` children).
-Details: [[19 Engine Events|Engine events]].
+Details: [[Engine events|19 Engine Events]].
 
 Use **`render()`** only when you need a string of HTML and never plan to update it through
 Jslade. Use **`<jslade>`** or **`renderTo()`** for every interactive widget on the page.
@@ -201,4 +201,4 @@ Jslade. Use **`<jslade>`** or **`renderTo()`** for every interactive widget on t
 
 ---
 
-← [[02 Jsd Anatomy|The .jsd file]] · [[04 Counter|Tutorial: counter]] →
+← [[The .jsd file|02 Jsd Anatomy]] · [[Tutorial: counter|04 Counter]] →

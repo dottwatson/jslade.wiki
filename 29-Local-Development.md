@@ -31,4 +31,4 @@ you do not want in the page `<head>`.
 
 ---
 
-← [[28 Common Errors Faq|Common errors and FAQ]] · [[A Cheatsheet|Cheatsheet]] →
+← [[Common errors and FAQ|28 Common Errors Faq]] · [[Cheatsheet|A Cheatsheet]] →

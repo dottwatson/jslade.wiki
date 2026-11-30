@@ -60,4 +60,4 @@ Jslade.start({ dev: true, showChannels: true })
 
 ---
 
-← [[12 Component Tree|Component tree]] · [[14 Instance Api|Instance API]] →
+← [[Component tree|12 Component Tree]] · [[Instance API|14 Instance Api]] →

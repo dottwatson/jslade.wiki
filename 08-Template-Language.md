@@ -86,4 +86,4 @@ Useful during development; remove from production templates.
 
 ---
 
-← [[07 Script Block|Script block]] · [[09 Event Directives|Event directives]] →
+← [[Script block|07 Script Block]] · [[Event directives|09 Event Directives]] →

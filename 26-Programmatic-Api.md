@@ -39,11 +39,11 @@ instance.remove()     // DOM only — no lifecycle
 el.component          // on the mount element
 ```
 
-Aligns with [[14 Instance Api|Instance API]].
+Aligns with [[Instance API|14 Instance Api]].
 
-Quick reference: [[G Debug Bar Quick Reference|Appendix G]].
+Quick reference: [[Appendix G|G Debug Bar Quick Reference]].
 
 
 ---
 
-← [[25 Templates And Directives|Templates and Directives tabs]] · [[27 Architecture And Customization|Architecture and customization]] →
+← [[Templates and Directives tabs|25 Templates And Directives]] · [[Architecture and customization|27 Architecture And Customization]] →

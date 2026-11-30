@@ -72,4 +72,4 @@ delegation; available for custom integrations.
 
 ---
 
-← [[13 Wire Localwire|Wire and localWire]] · [[15 Registering Components|Registering components]] →
+← [[Wire and localWire|13 Wire Localwire]] · [[Registering components|15 Registering Components]] →

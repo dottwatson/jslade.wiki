@@ -11,7 +11,7 @@ this.loadResources(entries)     // from a live instance — delegates to Jslade
 Both return a **Promise**. Call them from **`mount()`**. This is **not** `Jslade.import()` —
 that API registers component **source** strings (`<noembed>…</noembed>`), not network assets.
 
-Full API notes also live in [[07 Script Block|07-script-block.md]].
+Full API notes also live in [[07-script-block.md|07 Script Block]].
 Live demo: `playgrounds/sandbox/` → `demo/lazy-widget`.
 
 ---
@@ -244,4 +244,4 @@ early in `.then()` / `.catch()` when `_unmounted` is set — the CDN can finish 
 
 ---
 
-← [[16 Props From Backend|Props from the backend]] · [[18 Csp Security Performance|CSP, security, performance]] →
+← [[Props from the backend|16 Props From Backend]] · [[CSP, security, performance|18 Csp Security Performance]] →

@@ -13,7 +13,7 @@ component name  →  raw <noembed>…</noembed> source text
 
 **`Jslade.import()` is not a script loader.** It only registers component sources. To
 lazy-load JS/CSS from a component, use **`this.loadResources()`** —
-[[17 Load Resources|17-load-resources.md]].
+[[17-load-resources.md|17 Load Resources]].
 
 The raw text includes the full outer `<noembed name="…">…</noembed>` block.
 Your backend, build step, or inline HTML provides the map; Jslade parses and compiles when
@@ -28,7 +28,7 @@ Nothing mounts until you call **`Jslade.start()`** (or the alias **`Jslade.boots
 the instances. A name that is already registered — via **`import()`** or an in-page
 **`<noembed>`** — is mounted in the same turn, before the call returns. A missing name
 can be fetched from **`before('component:resolve')`**, which also covers literal
-**`@component('name')`** children. See [[19 Engine Events|Engine events]].
+**`@component('name')`** children. See [[Engine events|19 Engine Events]].
 **`render()`** does not wait. There is no autostart. Compilation is internal and runs on
 first use. A name already registered is never replaced.
 
@@ -483,7 +483,7 @@ await Jslade.mountAll(container)
 
 If those names are not imported yet, the same `await` waits while
 `component:resolve` fetches them. A name → URL map for that hook is in
-[[19 Engine Events#name-to-url-catalog|Engine events]].
+[[Engine events|19 Engine Events#name-to-url-catalog]].
 
 ### Templates and data in one API response
 
@@ -588,4 +588,4 @@ component and approximate source location when compile fails.
 
 ---
 
-← [[14 Instance Api|Instance API]] · [[16 Props From Backend|Props from the backend]] →
+← [[Instance API|14 Instance Api]] · [[Props from the backend|16 Props From Backend]] →

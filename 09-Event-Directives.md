@@ -61,4 +61,4 @@ fires.
 
 ---
 
-← [[08 Template Language|Template language]] · [[10 Scoped Css|Scoped CSS]] →
+← [[Template language|08 Template Language]] · [[Scoped CSS|10 Scoped Css]] →

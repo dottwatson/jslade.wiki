@@ -134,4 +134,4 @@ When state changes on a live instance:
 
 ---
 
-← [[06 Cart Tutorial|Tutorial: cart line item]] · [[08 Template Language|Template language]] →
+← [[Tutorial: cart line item|06 Cart Tutorial]] · [[Template language|08 Template Language]] →

@@ -62,4 +62,4 @@ inside `.then()` — see [External libraries](./components.md#external-libraries
 
 ---
 
-← [[27 Architecture And Customization|Architecture and customization]] · [[29 Local Development|Local development]] →
+← [[Architecture and customization|27 Architecture And Customization]] · [[Local development|29 Local Development]] →

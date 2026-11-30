@@ -49,4 +49,4 @@ yourself unless you are generating components programmatically at runtime.
 
 ---
 
-← [[01 How Jslade Thinks|How Jslade thinks]] · [[03 Boot Sequence|Boot sequence]] →
+← [[How Jslade thinks|01 How Jslade Thinks]] · [[Boot sequence|03 Boot Sequence]] →

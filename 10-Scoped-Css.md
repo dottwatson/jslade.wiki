@@ -33,4 +33,4 @@ You may have multiple roots with `style-scoped` in one template if layout requir
 
 ---
 
-← [[09 Event Directives|Event directives]] · [[11 Javascript Subset|JavaScript subset]] →
+← [[Event directives|09 Event Directives]] · [[JavaScript subset|11 Javascript Subset]] →

@@ -5,7 +5,7 @@
 `jslade-debug.js` registers listeners on **`Jslade._hooks`** when `attachDebug(Jslade)` runs.
 
 Integrators should prefer the public API — **`Jslade.before()` / `Jslade.after()`** —
-documented in [[19 Engine Events|Engine events]].
+documented in [[Engine events|19 Engine Events]].
 
 | Legacy hook (`_hooks`) | Public `after(…)` event |
 |------------------------|-------------------------|
@@ -82,4 +82,4 @@ body.jslade-debug-active {
 
 ---
 
-← [[26 Programmatic Api|Programmatic API]] · [[28 Common Errors Faq|Common errors and FAQ]] →
+← [[Programmatic API|26 Programmatic Api]] · [[Common errors and FAQ|28 Common Errors Faq]] →

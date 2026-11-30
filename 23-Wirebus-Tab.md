@@ -39,7 +39,7 @@ Expanded channels **stay expanded** across refreshes (saved to `localStorage`).
 | Duplicate handlers | Multiple `receive()` in `mount()` or re-subscribing in `updated()` |
 | Child cannot reach parent | Child must use `this.parent.localWire`, not its own `localWire` |
 
-Concepts: [[13 Wire Localwire|Wire and localWire]].
+Concepts: [[Wire and localWire|13 Wire Localwire]].
 
 Enable console logging alongside the tab:
 
@@ -50,4 +50,4 @@ Jslade.start({ dev: true, showChannels: true })
 
 ---
 
-← [[22 Components Tab|Components tab]] · [[24 Resources And Performance|Resources and Performance tabs]] →
+← [[Components tab|22 Components Tab]] · [[Resources and Performance tabs|24 Resources And Performance]] →

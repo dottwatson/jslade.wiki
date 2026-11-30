@@ -28,7 +28,7 @@ Each part builds on the previous one:
 | **VIII — Troubleshooting** | FAQ and local dev workflow |
 
 Appendices collect quick-reference tables. **Contributors** who work on the engine itself
-should read [[Build|contributing/build.md]] — that material is outside the
+should read [[contributing/build.md|Build]] — that material is outside the
 user-facing book.
 
 ---
@@ -36,23 +36,23 @@ user-facing book.
 ## Reading paths
 
 **Quick start (2–3 hours)**  
-[[01 How Jslade Thinks|How Jslade thinks]] →
-[[04 Counter|Counter]] →
-[[05 Task List|Task list]] →
-[[21 Setup And Workflow|Debug bar setup]] →
-[[15 Registering Components|Registering components]]
+[[How Jslade thinks|01 How Jslade Thinks]] →
+[[Counter|04 Counter]] →
+[[Task list|05 Task List]] →
+[[Debug bar setup|21 Setup And Workflow]] →
+[[Registering components|15 Registering Components]]
 
 **Full book**  
 Part I through VIII in order.
 
 **Debug-first** (you know React/Vue and want visibility first)  
-[[01 How Jslade Thinks|Mental model]] →
-[[20 Why The Debug Bar|Why the debug bar]] →
-[[21 Setup And Workflow|Setup]] →
-[[22 Components Tab|Components tab]] →
-[[04 Counter|Counter tutorial]] →
-[[13 Wire Localwire|Wire]] →
-[[23 Wirebus Tab|WireBus tab]]
+[[Mental model|01 How Jslade Thinks]] →
+[[Why the debug bar|20 Why The Debug Bar]] →
+[[Setup|21 Setup And Workflow]] →
+[[Components tab|22 Components Tab]] →
+[[Counter tutorial|04 Counter]] →
+[[Wire|13 Wire Localwire]] →
+[[WireBus tab|23 Wirebus Tab]]
 
 ---
 
@@ -80,4 +80,4 @@ that is the fastest way to connect the prose to what actually happens in the bro
 
 ---
 
-[[01 How Jslade Thinks|How Jslade thinks]] →
+[[How Jslade thinks|01 How Jslade Thinks]] →

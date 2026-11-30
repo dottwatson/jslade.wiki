@@ -1,57 +1,57 @@
 ### [[Home]]
 
 **Preface**
-- [[00 Preface|About this book]]
+- [[About this book|00 Preface]]
 
 **Part I — Mental model**
-- [[01 How Jslade Thinks|How Jslade thinks]]
-- [[02 Jsd Anatomy|The .jsd file]]
-- [[03 Boot Sequence|Boot sequence]]
+- [[How Jslade thinks|01 How Jslade Thinks]]
+- [[The .jsd file|02 Jsd Anatomy]]
+- [[Boot sequence|03 Boot Sequence]]
 
 **Part II — Your first hour**
-- [[04 Counter|Tutorial: counter]]
-- [[05 Task List|Tutorial: task list]]
-- [[06 Cart Tutorial|Tutorial: cart line item]]
+- [[Tutorial: counter|04 Counter]]
+- [[Tutorial: task list|05 Task List]]
+- [[Tutorial: cart line item|06 Cart Tutorial]]
 
 **Part III — Component anatomy**
-- [[07 Script Block|Script block]]
-- [[08 Template Language|Template language]]
-- [[09 Event Directives|Event directives]]
-- [[10 Scoped Css|Scoped CSS]]
-- [[11 Javascript Subset|JavaScript subset]]
+- [[Script block|07 Script Block]]
+- [[Template language|08 Template Language]]
+- [[Event directives|09 Event Directives]]
+- [[Scoped CSS|10 Scoped Css]]
+- [[JavaScript subset|11 Javascript Subset]]
 
 **Part IV — Composition**
-- [[12 Component Tree|Component tree]]
-- [[13 Wire Localwire|Wire and localWire]]
-- [[14 Instance Api|Instance API]]
+- [[Component tree|12 Component Tree]]
+- [[Wire and localWire|13 Wire Localwire]]
+- [[Instance API|14 Instance Api]]
 
 **Part V — Integration**
-- [[15 Registering Components|Registering components]]
-- [[16 Props From Backend|Props from the backend]]
-- [[17 Load Resources|Lazy JS/CSS (loadResources)]]
-- [[18 Csp Security Performance|CSP, security, performance]]
-- [[19 Engine Events|Engine events]]
+- [[Registering components|15 Registering Components]]
+- [[Props from the backend|16 Props From Backend]]
+- [[Lazy JS/CSS (loadResources)|17 Load Resources]]
+- [[CSP, security, performance|18 Csp Security Performance]]
+- [[Engine events|19 Engine Events]]
 
 **Part VI — Extending**
-- [[19 Custom Directives|Custom directives]]
+- [[Custom directives|19 Custom Directives]]
 
 **Part VII — Debug bar**
-- [[20 Why The Debug Bar|Why the debug bar]]
-- [[21 Setup And Workflow|Setup and workflow]]
-- [[22 Components Tab|Components tab]]
-- [[23 Wirebus Tab|WireBus tab]]
-- [[24 Resources And Performance|Resources and Performance tabs]]
-- [[25 Templates And Directives|Templates and Directives tabs]]
-- [[26 Programmatic Api|Programmatic API]]
-- [[27 Architecture And Customization|Architecture and customization]]
+- [[Why the debug bar|20 Why The Debug Bar]]
+- [[Setup and workflow|21 Setup And Workflow]]
+- [[Components tab|22 Components Tab]]
+- [[WireBus tab|23 Wirebus Tab]]
+- [[Resources and Performance tabs|24 Resources And Performance]]
+- [[Templates and Directives tabs|25 Templates And Directives]]
+- [[Programmatic API|26 Programmatic Api]]
+- [[Architecture and customization|27 Architecture And Customization]]
 
 **Part VIII — Troubleshooting**
-- [[28 Common Errors Faq|Common errors and FAQ]]
-- [[29 Local Development|Local development]]
+- [[Common errors and FAQ|28 Common Errors Faq]]
+- [[Local development|29 Local Development]]
 
 **Appendices**
-- [[A Cheatsheet|Cheatsheet]]
-- [[G Debug Bar Quick Reference|Debug bar quick reference]]
+- [[Cheatsheet|A Cheatsheet]]
+- [[Debug bar quick reference|G Debug Bar Quick Reference]]
 
 **Contributors**
-- [[Build|Building the engine]]
+- [[Building the engine|Build]]

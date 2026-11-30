@@ -1,6 +1,6 @@
 # Debug bar quick reference
 
-Condensed reference. Full guide: [[20 Why The Debug Bar|20-why-the-debug-bar.md]].
+Condensed reference. Full guide: [[20-why-the-debug-bar.md|20 Why The Debug Bar]].
 
 ## Keyboard Shortcuts
 
@@ -69,4 +69,4 @@ el.component         // → the instance
 
 ---
 
-← [[A Cheatsheet|Cheatsheet]] · [[Build|Building the engine]] →
+← [[Cheatsheet|A Cheatsheet]] · [[Building the engine|Build]] →

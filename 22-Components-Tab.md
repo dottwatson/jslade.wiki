@@ -42,16 +42,16 @@ The tree updates in real time as instances are created or destroyed, including w
 
 ## 💡 Debug moments
 
-**After [[04 Counter|Counter tutorial]]:** one node `demo/counter` — set
+**After [[Counter tutorial|04 Counter]]:** one node `demo/counter` — set
 `count` to `99` in State → Apply.
 
-**After [[12 Component Tree|Component tree]]:** expand parent → child
+**After [[Component tree|12 Component Tree]]:** expand parent → child
 nodes; click child label to locate chips on the page.
 
 **When props look wrong:** compare **State** with what you passed in `props='…'` on
-`<jslade>` ([[16 Props From Backend|Props from backend]]).
+`<jslade>` ([[Props from backend|16 Props From Backend]]).
 
 
 ---
 
-← [[21 Setup And Workflow|Setup and workflow]] · [[23 Wirebus Tab|WireBus tab]] →
+← [[Setup and workflow|21 Setup And Workflow]] · [[WireBus tab|23 Wirebus Tab]] →
